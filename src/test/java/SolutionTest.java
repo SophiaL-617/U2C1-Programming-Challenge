@@ -22,6 +22,34 @@ public class SolutionTest {
         assertEquals("ad", s.everyOtherChar("ab cd"));
     }
 
+    @Test
+    public void testEveryOtherCharno() {
+        // space space space sahur
+        Solution s = new Solution();
+        assertEquals("", s.everyOtherChar("      "));
+    }
+
+    @Test
+    public void testEveryOtherCharone() {
+        // space space space sahur
+        Solution s = new Solution();
+        assertEquals("m", s.everyOtherChar("m"));
+    }
+
+    @Test
+    public void testEveryOtherChartwo() {
+        // space space space sahur
+        Solution s = new Solution();
+        assertEquals("m", s.everyOtherChar("mn"));
+    }
+
+    @Test
+    public void testEveryOtherCharrealno() {
+        // test if it handles empty
+        Solution s = new Solution();
+        assertEquals("", s.everyOtherChar(""));
+    }
+
     // halvingSteps
 
     @Test
@@ -34,6 +62,18 @@ public class SolutionTest {
     public void testHalvingStepsOdd() {
         Solution s = new Solution();
         assertEquals(5, s.halvingSteps(45));
+    }
+
+    @Test
+    public void testHalvingSteps0() {
+        Solution s = new Solution();
+        assertEquals(0, s.halvingSteps(0));
+    }
+
+    @Test
+    public void testHalvingSteps1() {
+        Solution s = new Solution();
+        assertEquals(0, s.halvingSteps(1));
     }
 
     // factorial
@@ -51,6 +91,12 @@ public class SolutionTest {
         assertEquals(1.0, s.factorial(0), 1e-9);
     }
 
+        @Test
+    public void testFactorial1() {
+        Solution s = new Solution();
+        assertEquals(1, s.factorial(1), 1e-9);
+    }
+
     // rightTriangle
 
     @Test
@@ -63,5 +109,11 @@ public class SolutionTest {
     public void testRightTriangleOneRow() {
         Solution s = new Solution();
         assertEquals("*\n", s.rightTriangle(1, "*"));
+    }
+
+    @Test
+    public void testRightTriangleZeroRow() {
+        Solution s = new Solution();
+        assertEquals("", s.rightTriangle(0, "*"));
     }
 }
